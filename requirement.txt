@@ -1,0 +1,5 @@
+Berikut Hasil Laravel Uji Teknis:
+
+Untuk database ujiteknis.sql
+username : admin
+password : admin123
